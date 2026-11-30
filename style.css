@@ -1601,3 +1601,20 @@ a.project-card:focus-visible .project-visual > * {
   background: #000;
 }
 
+
+/* Luft runt graferna på glass-caset, så att texten efter inte ligger tätt inpå */
+.case-chart {
+  margin: 32px 0 40px;
+}
+
+.case-chart h3 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.case-chart figcaption {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin-top: 12px;
+}
